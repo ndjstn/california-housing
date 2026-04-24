@@ -1,0 +1,42 @@
+{
+  "best_model": {
+    "phase": "Clustered",
+    "model": "Clustered_GB",
+    "metrics": {
+      "RMSE": 0.4834212958026087,
+      "MAE": 0.31786031343382704,
+      "R2": 0.8216616696650016
+    }
+  },
+  "phase_best": [
+    {
+      "Phase": "Clustered",
+      "Model": "Clustered_GB",
+      "RMSE": 0.4834212958026087,
+      "MAE": 0.31786031343382704,
+      "R2": 0.8216616696650016
+    },
+    {
+      "Phase": "Engineered",
+      "Model": "RandomForest",
+      "RMSE": 0.48854284755195665,
+      "MAE": 0.3149155192861554,
+      "R2": 0.817862882613509
+    },
+    {
+      "Phase": "+Coast",
+      "Model": "RandomForest",
+      "RMSE": 0.4894352812680539,
+      "MAE": 0.3179633003654137,
+      "R2": 0.8171968457729066
+    },
+    {
+      "Phase": "Baseline",
+      "Model": "RandomForest",
+      "RMSE": 0.5117839989982598,
+      "MAE": 0.33499879586909204,
+      "R2": 0.8001212858124206
+    }
+  ],
+  "cluster_k": 3
+}
